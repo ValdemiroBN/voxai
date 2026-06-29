@@ -1,0 +1,21 @@
+# Ambientes virtuais
+venv/
+env/
+.env
+
+# Arquivos temporários do Python e Backend
+__pycache__/
+*.pyc
+temp_uploads/
+outputs/
+*.srt
+*.vtt
+
+# Dependências do Frontend
+# (O Vite já criou um .gitignore dentro da pasta voxai-frontend, mas é bom garantir)
+node_modules/
+dist/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
